@@ -1,0 +1,107 @@
+acm_co_I:
+  seed: 38108
+  num_hidden: 256
+  drop_edge_rate_1: 0.7
+  drop_edge_rate_2: 0.7
+  drop_feature_rate_1: 0.7
+  drop_feature_rate_2: 0.7
+  num_epochs: 200
+  batch_size: null
+  learning_rate: 0.01
+  weight_decay: 0
+  gamma1: 1
+  gamma2: 1
+  tau: 0.1
+  fussy: 6
+  alpha: 0.7
+  beta: 0.5
+
+acm_co_II:
+  seed: 38108
+  num_hidden: 256
+  drop_edge_rate_1: 0.7
+  drop_edge_rate_2: 0.7
+  drop_feature_rate_1: 0.7
+  drop_feature_rate_2: 0.7
+  num_epochs: 200
+  batch_size: null
+  learning_rate: 0.01
+  weight_decay: 0
+  gamma1: 1
+  gamma2: 0.01
+  tau: 1
+  fussy: 3
+  alpha: 0.7
+  beta: 0.7
+
+citation_co_I:
+  seed: 38108
+  num_hidden: 256
+  drop_edge_rate_1: 0.7
+  drop_edge_rate_2: 0.7
+  drop_feature_rate_1: 0.7
+  drop_feature_rate_2: 0.7
+  num_epochs: 200
+  batch_size: null
+  learning_rate: 0.01
+  weight_decay: 0
+  gamma1: 0.1
+  gamma2: 1
+  tau: 0.1
+  fussy: 5
+  alpha: 0.5
+  beta: 0.5
+  
+citation_co_II:
+  seed: 38108
+  num_hidden: 256
+  drop_edge_rate_1: 0.7
+  drop_edge_rate_2: 0.7
+  drop_feature_rate_1: 0.7
+  drop_feature_rate_2: 0.7
+  num_epochs: 200
+  batch_size: null
+  learning_rate: 0.01
+  weight_decay: 0
+  gamma1: 1
+  gamma2: 0.01
+  tau: 5
+  fussy: 6
+  alpha: 0.7
+  beta: 0.5
+
+dblp_co_I:
+  seed: 38108
+  num_hidden: 256
+  drop_edge_rate_1: 0.7
+  drop_edge_rate_2: 0.7
+  drop_feature_rate_1: 0.7
+  drop_feature_rate_2: 0.7
+  num_epochs: 200
+  batch_size: null
+  learning_rate: 0.01
+  weight_decay: 0
+  gamma1: 1
+  gamma2: 0.1
+  tau: 5
+  fussy: 7
+  alpha: 0.7
+  beta: 0.5
+
+dblp_co_II:
+  seed: 38108
+  num_hidden: 256
+  drop_edge_rate_1: 0.7
+  drop_edge_rate_2: 0.7
+  drop_feature_rate_1: 0.7
+  drop_feature_rate_2: 0.7
+  num_epochs: 200
+  batch_size: null
+  learning_rate: 0.001
+  weight_decay: 0
+  gamma1: 1
+  gamma2: 10
+  tau: 10
+  fussy: 4
+  alpha: 0.7
+  beta: 0.2
